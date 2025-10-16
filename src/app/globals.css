@@ -14,7 +14,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
+    /* --background: #0a0a0a; */
     --foreground: #ededed;
   }
 }
@@ -22,5 +22,35 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', sans-serif;
 }
+
+
+ /* Custom styles for color input */
+ .color-input-wrapper {
+   position: relative;
+   width: 3rem;
+   /* w-12 */
+   height: 3rem;
+   /* h-12 */
+ }
+
+ .color-input-wrapper input[type="color"] {
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   opacity: 0;
+   cursor: pointer;
+ }
+
+ .color-input-wrapper .color-preview {
+   width: 100%;
+   height: 100%;
+   border-radius: 0.5rem;
+   /* rounded-lg */
+   border: 1px solid #e5e7eb;
+   /* border-gray-200 */
+   pointer-events: none;
+ }
